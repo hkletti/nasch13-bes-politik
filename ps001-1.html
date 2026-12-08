@@ -30,6 +30,7 @@
 <div class="card">
   <h2><span class="n">1</span> So geht ein Blatt</h2>
   <p><span class="verb">Lies</span>. <span class="verb">Hake ab</span>.</p>
+  <div class="how no-print"><b>So geht's:</b><span>📖 Lesen</span><span>☑️ Kästchen antippen</span></div>
   <label class="check"><input type="checkbox" data-k="f1"><span>Ich lese die Aufgabe. Ich kann sie mir auch vorlesen lassen (🔊).</span></label>
   <label class="check"><input type="checkbox" data-k="f2"><span>Grün ✓ heißt: richtig. Rot ✗ heißt: noch mal versuchen.</span></label>
   <label class="check"><input type="checkbox" data-k="f3"><span>Nach 2 Versuchen bekomme ich einen Tipp.</span></label>
@@ -39,22 +40,24 @@
 <div class="card">
   <h2><span class="n">2</span> Was ist Politik?</h2>
   <p><span class="verb">Wähle</span>: Ist das Politik?</p>
+  <div class="how no-print"><b>So geht's:</b><span>👆 Auswählen</span><span class="fbk"><i class="y">✓</i> oder <i class="x">✗</i> kommt sofort</span></div>
   <div class="tw"><table class="t">
     <tr><th>Situation</th><th>Politik?</th></tr>
-    <tr><td>Die Stadt baut einen neuen Spielplatz.</td><td><select data-k="f5" data-h="44233a614657" data-tip="Tipp: Lies noch mal den Infokasten und im Buch „Wirtschaftskunde“, Wirtschaftskunde."><option></option><option>ja</option><option>nein</option></select></td></tr>
-    <tr><td>Ich esse ein Brötchen.</td><td><select data-k="f6" data-h="cc6cf43f4e10" data-tip="Tipp: Lies noch mal den Infokasten und im Buch „Wirtschaftskunde“, Wirtschaftskunde."><option></option><option>ja</option><option>nein</option></select></td></tr>
-    <tr><td>Die Klasse wählt eine Klassensprecherin.</td><td><select data-k="f7" data-h="05b061660838" data-tip="Tipp: Lies noch mal den Infokasten und im Buch „Wirtschaftskunde“, Wirtschaftskunde."><option></option><option>ja</option><option>nein</option></select></td></tr>
-    <tr><td>Ich schlafe.</td><td><select data-k="f8" data-h="a0a2633aae97" data-tip="Tipp: Lies noch mal den Infokasten und im Buch „Wirtschaftskunde“, Wirtschaftskunde."><option></option><option>ja</option><option>nein</option></select></td></tr>
+    <tr><td>Die Stadt baut einen neuen Spielplatz.</td><td><select data-k="f5" data-h="44233a614657" data-tip="Tipp: Lies noch mal den Infokasten und im Buch „Wirtschaftskunde“, Wirtschaftskunde."><option value="">wählen …</option><option>ja</option><option>nein</option></select></td></tr>
+    <tr><td>Ich esse ein Brötchen.</td><td><select data-k="f6" data-h="cc6cf43f4e10" data-tip="Tipp: Lies noch mal den Infokasten und im Buch „Wirtschaftskunde“, Wirtschaftskunde."><option value="">wählen …</option><option>ja</option><option>nein</option></select></td></tr>
+    <tr><td>Die Klasse wählt eine Klassensprecherin.</td><td><select data-k="f7" data-h="05b061660838" data-tip="Tipp: Lies noch mal den Infokasten und im Buch „Wirtschaftskunde“, Wirtschaftskunde."><option value="">wählen …</option><option>ja</option><option>nein</option></select></td></tr>
+    <tr><td>Ich schlafe.</td><td><select data-k="f8" data-h="a0a2633aae97" data-tip="Tipp: Lies noch mal den Infokasten und im Buch „Wirtschaftskunde“, Wirtschaftskunde."><option value="">wählen …</option><option>ja</option><option>nein</option></select></td></tr>
   </table></div>
 </div>
 
 <div class="card proof">
   <h2><span class="n">3</span> Mein Ziel</h2>
   <p><span class="verb">Wähle</span> und <span class="verb">schreib</span>.</p>
+  <div class="how no-print"><b>So geht's:</b><span>👆 Auswählen</span><span>✏️ Schreiben</span><span>🙋 Zeigen und Kürzel holen</span><span class="fbk"><i class="y">✓</i> oder <i class="x">✗</i> kommt nach dem Schreiben</span></div>
   <label class="f">Das will ich in Politik lernen:</label>
-  <select data-k="f9"><option></option><option>meine Rechte kennen</option><option>mit Geld umgehen</option><option>mitreden können</option><option>alles davon</option></select>
+  <select data-k="f9"><option value="">wählen …</option><option>meine Rechte kennen</option><option>mit Geld umgehen</option><option>mitreden können</option><option>alles davon</option></select>
   <label class="f">Mein Satz: Ich will …</label>
-  <input type="text" data-k="f10" data-min="3" data-tip="Tipp: Lies noch mal den Infokasten und im Buch „Wirtschaftskunde“, Wirtschaftskunde.">
+  <input type="text" data-k="f10" data-min="3" data-tip="Tipp: Lies noch mal den Infokasten und im Buch „Wirtschaftskunde“, Wirtschaftskunde." data-minph placeholder="mindestens 3 Wörter">
   <label class="f">Bestätigt von (Kürzel der Lehrkraft)</label>
   <input type="text" data-k="kz11" placeholder="Kürzel">
 </div>
